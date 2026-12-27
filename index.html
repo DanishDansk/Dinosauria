@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Forty Rings</title>
+<meta name="claude:search" content="A 3D open-world browser game where you live one Tyrannosaurus rex life, from a cat-sized hatchling to king of a river plain. Forty-one years of growing, hunting, hiding and fighting, with a journal that says which facts are known, debated or made up.">
+<meta name="description" content="Live one T. rex life, from hatchling to king. A free 3D browser game built on real research.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="style.css"></head>
+<body><canvas id="c" tabindex="0" aria-label="Game view"></canvas>
+<div id="hud" hidden>
+ <div id="hl"><div id="tl"><canvas id="meter" width="192" height="192"></canvas><div><p id="yr"></p><p id="ssn"></p><p id="goal"><svg id="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5 16.5 17 10 13.4 3.5 17Z"/></svg><span id="gtext"></span></p></div></div>
+ <div id="bars"><div id="b-hp"><span>Health</span><i><b></b></i></div><div id="b-fd"><span>Food</span><i><b></b></i></div><div id="b-st"><span>Breath</span><i><b></b></i></div><p id="hid"></p></div></div>
+ <div id="hm"><div id="danger"></div><div id="boss" hidden><p></p><i><b></b></i></div></div>
+ <div id="hr"><div id="toasts" role="status"></div></div>
+ <div id="place"></div>
+ <div id="hb"><div id="hint" role="status"></div><div id="restbar"><i></i></div></div>
+ <dl id="keys"></dl>
+ <div id="touch"><div id="stick"><i></i></div><button id="t-bite">Bite</button><button id="t-hide" aria-pressed="false">Hide</button><button id="t-smell">Smell</button><button id="t-call">Call</button><button id="t-rest">Rest</button><button id="t-map">Map</button><button id="t-pause">Menu</button></div></div>
+<main id="ui"></main><script type="module" src="js/main.js"></script>
+<noscript><p style="padding:2rem;color:#eceee6">This game needs JavaScript.</p></noscript></body></html>
